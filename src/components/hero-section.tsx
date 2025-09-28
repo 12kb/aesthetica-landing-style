@@ -1,12 +1,12 @@
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-image.jpg";
 
-const HeroSection = () => {
+export const HeroSection = () => {
   return (
     <section className="min-h-screen flex items-center justify-center hero-bg relative overflow-hidden">
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
-        style={{ backgroundImage: `url(${heroImage})` }}
+        style={{ backgroundImage: `url(${heroImage.src})` }}
       />
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center fade-in-up">
@@ -29,5 +29,3 @@ const HeroSection = () => {
     </section>
   );
 };
-
-export default HeroSection;

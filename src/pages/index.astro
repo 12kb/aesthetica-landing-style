@@ -1,0 +1,18 @@
+---
+import Layout from "@/layouts/layout.astro";
+import { HeroSection } from "@/components/hero-section";
+import AdvantagesSection from "@/components/advantages-section";
+import ContactSection from "@/components/contact-section";
+import ResultsGallery from "@/components/results-gallery";
+import ServicesSection from "@/components/services-section";
+---
+
+<Layout>
+  <div class="min-h-screen">
+    <HeroSection client:idle />
+    <ServicesSection />
+    <AdvantagesSection />
+    <ResultsGallery />
+    <ContactSection />
+  </div>
+</Layout>

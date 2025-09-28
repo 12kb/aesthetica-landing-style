@@ -56,7 +56,7 @@ const AdvantagesSection = () => {
           <div className="relative">
             <div className="rounded-2xl overflow-hidden shadow-elegant">
               <img 
-                src={clinicImage} 
+                src={clinicImage.src} 
                 alt="Интерьер клиники эстетической медицины"
                 className="w-full h-[500px] object-cover"
               />
