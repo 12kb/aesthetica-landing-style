@@ -1,10 +1,10 @@
 ---
-import Layout from "@/layouts/layout.astro";
-import { HeroSection } from "@/components/hero-section";
 import AdvantagesSection from "@/components/advantages-section";
 import ContactSection from "@/components/contact-section";
-import ResultsGallery from "@/components/results-gallery";
+import { DreamTeam } from "@/components/dream-team";
+import { HeroSection } from "@/components/hero-section";
 import ServicesSection from "@/components/services-section";
+import Layout from "@/layouts/layout.astro";
 ---
 
 <Layout>
@@ -12,7 +12,7 @@ import ServicesSection from "@/components/services-section";
     <HeroSection client:idle />
     <ServicesSection />
     <AdvantagesSection />
-    <ResultsGallery />
+    <DreamTeam />
     <ContactSection />
   </div>
 </Layout>
