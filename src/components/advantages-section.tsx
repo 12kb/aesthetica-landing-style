@@ -28,10 +28,10 @@ const AdvantagesSection = () => {
 	return (
 		<section className="py-20">
 			<div className="container mx-auto px-6">
-				<div className="grid lg:grid-cols-2 gap-16 items-center">
+				<div className="grid items-center gap-16 lg:grid-cols-2">
 					<div className="fade-in-up">
 						<h2 className="section-title">Почему выбирают нас</h2>
-						<p className="text-lg text-muted-foreground mb-8">
+						<p className="mb-8 text-lg text-muted-foreground">
 							Мы создаем атмосферу доверия и комфорта, где каждый клиент
 							получает максимальное внимание и заботу
 						</p>
@@ -41,11 +41,11 @@ const AdvantagesSection = () => {
 								const Icon = advantage.icon;
 								return (
 									<div key={index} className="flex gap-4">
-										<div className="bg-gradient-secondary rounded-full p-3 shrink-0">
-											<Icon className="w-6 h-6 text-primary" />
+										<div className="shrink-0 rounded-full bg-gradient-secondary p-3">
+											<Icon className="h-6 w-6 text-primary" />
 										</div>
 										<div>
-											<h3 className="text-lg font-medium mb-2">
+											<h3 className="mb-2 font-medium text-lg">
 												{advantage.title}
 											</h3>
 											<p className="text-muted-foreground">
@@ -59,16 +59,16 @@ const AdvantagesSection = () => {
 					</div>
 
 					<div className="relative">
-						<div className="rounded-2xl overflow-hidden shadow-elegant">
+						<div className="overflow-hidden rounded-2xl shadow-elegant">
 							<img
 								src={clinicImage.src}
 								alt="Интерьер клиники эстетической медицины"
-								className="w-full h-[500px] object-cover"
+								className="h-[500px] w-full object-cover"
 							/>
 						</div>
-						<div className="absolute -bottom-6 -left-6 bg-card rounded-xl p-6 shadow-soft border">
-							<p className="text-2xl font-bold text-primary mb-1">500+</p>
-							<p className="text-sm text-muted-foreground">
+						<div className="-bottom-6 -left-6 absolute rounded-xl border bg-card p-6 shadow-soft">
+							<p className="mb-1 font-bold text-2xl text-primary">500+</p>
+							<p className="text-muted-foreground text-sm">
 								Довольных клиентов
 							</p>
 						</div>
