@@ -1,5 +1,6 @@
-import { CheckCircle, Users, Award, Clock } from "lucide-react";
+import { CheckCircle, Users, Award, Clock, Sparkles } from "lucide-react";
 import clinicImage from "@/assets/clinic-interior.jpg";
+import cosmeticsImage from "@/assets/luxury-cosmetics.jpg";
 
 const advantages = [
   {
@@ -21,6 +22,11 @@ const advantages = [
     icon: Clock,
     title: "Индивидуальный подход",
     description: "Разрабатываем персональные программы для каждого клиента",
+  },
+  {
+    icon: Sparkles,
+    title: "Элитная косметика",
+    description: "Используем только премиальные препараты от ведущих мировых брендов",
   },
 ];
 
@@ -53,17 +59,29 @@ const AdvantagesSection = () => {
             </div>
           </div>
           
-          <div className="relative">
-            <div className="rounded-2xl overflow-hidden shadow-elegant">
-              <img 
-                src={clinicImage} 
-                alt="Интерьер клиники эстетической медицины"
-                className="w-full h-[500px] object-cover"
-              />
+          <div className="space-y-6">
+            <div className="relative">
+              <div className="rounded-2xl overflow-hidden shadow-elegant">
+                <img 
+                  src={clinicImage} 
+                  alt="Интерьер клиники эстетической медицины"
+                  className="w-full h-[300px] object-cover"
+                />
+              </div>
             </div>
-            <div className="absolute -bottom-6 -left-6 bg-card rounded-xl p-6 shadow-soft border">
-              <p className="text-2xl font-bold text-primary mb-1">500+</p>
-              <p className="text-sm text-muted-foreground">Довольных клиентов</p>
+            
+            <div className="relative">
+              <div className="rounded-2xl overflow-hidden shadow-elegant">
+                <img 
+                  src={cosmeticsImage} 
+                  alt="Премиальная косметика для эстетической медицины"
+                  className="w-full h-[300px] object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-4 -left-4 bg-card rounded-xl p-6 shadow-soft border">
+                <p className="text-2xl font-bold text-primary mb-1">500+</p>
+                <p className="text-sm text-muted-foreground">Довольных клиентов</p>
+              </div>
             </div>
           </div>
         </div>
