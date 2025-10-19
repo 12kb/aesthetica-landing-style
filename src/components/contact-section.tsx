@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
+import { CONTACTS_SECTION_ID } from '@/lib/const';
 
 const contactInfo = [
 	{
@@ -27,7 +28,7 @@ const contactInfo = [
 
 const ContactSection = () => {
 	return (
-		<section className="bg-gradient-hero py-20">
+		<section className="bg-gradient-hero py-20" id={CONTACTS_SECTION_ID}>
 			<div className="container mx-auto px-6">
 				<div className="mb-16 text-center">
 					<h2 className="section-title">Связаться с нами</h2>

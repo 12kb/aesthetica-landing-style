@@ -8,6 +8,7 @@ import {
 	Star,
 	Syringe,
 } from 'lucide-react';
+import { SERVICES_SECTION_ID } from '@/lib/const';
 
 const services = [
 	{
@@ -55,7 +56,7 @@ const services = [
 
 const ServicesSection = () => {
 	return (
-		<section className="bg-card py-20">
+		<section className="bg-card py-20" id={SERVICES_SECTION_ID}>
 			<div className="container mx-auto px-6">
 				<div className="mb-16 text-center">
 					<h2 className="section-title">Наши услуги</h2>

@@ -1,8 +1,19 @@
+import { useCallback } from 'react';
 import mainBg from '@/assets/main-bg.webp';
 import logomage from '@/assets/maori-logo.png';
 import { Button } from '@/components/ui/button';
+import { CONTACTS_SECTION_ID, SERVICES_SECTION_ID } from '@/lib/const';
+import { scrollToId } from '@/lib/utils';
 
 export const HeroSection = () => {
+	const handleServicesClick = useCallback(() => {
+		scrollToId(SERVICES_SECTION_ID);
+	}, []);
+
+	const handleScheduleVisitClick = useCallback(() => {
+		scrollToId(CONTACTS_SECTION_ID);
+	}, []);
+
 	return (
 		<section className="hero-bg relative flex min-h-screen items-center justify-center overflow-hidden">
 			<div
@@ -24,6 +35,7 @@ export const HeroSection = () => {
 						<Button
 							size="lg"
 							className="border-0 bg-gradient-primary px-8 text-lg shadow-soft hover:opacity-90"
+							onClick={handleScheduleVisitClick}
 						>
 							Записаться на консультацию
 						</Button>
@@ -31,6 +43,7 @@ export const HeroSection = () => {
 							variant="outline"
 							size="lg"
 							className="border-primary px-8 text-lg text-primary hover:bg-primary hover:text-primary-foreground"
+							onClick={handleServicesClick}
 						>
 							Наши услуги
 						</Button>
