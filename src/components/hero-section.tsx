@@ -1,4 +1,4 @@
-import heroImage from '@/assets/hero-image.jpg';
+import maori1 from '@/assets/maori-1-l.jpeg';
 import logomage from '@/assets/maori-logo.png';
 import { Button } from '@/components/ui/button';
 
@@ -7,7 +7,7 @@ export const HeroSection = () => {
 		<section className="hero-bg relative flex min-h-screen items-center justify-center overflow-hidden">
 			<div
 				className="absolute inset-0 bg-center bg-cover bg-no-repeat opacity-20"
-				style={{ backgroundImage: `url(${heroImage.src})` }}
+				style={{ backgroundImage: `url(${maori1.src})` }}
 			/>
 			<img
 				className={'absolute top-10 right-10'}
@@ -18,8 +18,8 @@ export const HeroSection = () => {
 				<div className="fade-in-up mx-auto max-w-4xl text-center">
 					<h1 className="hero-title mb-6">Преображение через красоту</h1>
 					<p className="mb-8 font-light text-muted-foreground text-xl md:text-2xl">
-						Современная клиника эстетической медицины с индивидуальным подходом
-						к каждому клиенту
+						Современный центр эстетической медицины с индивидуальным подходом к
+						каждому пациенту
 					</p>
 					<div className="flex flex-col justify-center gap-4 sm:flex-row">
 						<Button

@@ -7,27 +7,29 @@ import { Card, CardContent } from './ui/card';
 const team = [
 	{
 		name: 'Русакова Ольга Александровна',
-		status: ['Врач-дерматолог', 'врач-косметолог', 'основатель клинники'],
+		status: ['Руководитель центра', 'врач-дерматолог', 'врач-косметолог'],
 		photo: olga,
-		experience: '15+ лет опыта',
-		specialization: 'Инъекционная косметология, контурная пластика',
-		education: 'Первый МГМУ им. Сеченова',
+		experience: '16+ лет опыта',
+		specialization: '',
+		education: 'ОмГМА',
 	},
 	{
 		name: 'Пушкарева Ксения Николаевна',
 		status: ['Врач-дерматолог', 'врач-косметолог'],
-		specialization: 'Аппаратная косметология, лазерные процедуры',
+		specialization:
+			'Инъекционная косметология, ботулинотерапия,пилинги, гидропилинг ,чистка лица. Уходовые процедуры.',
 		photo: ksenia,
-		experience: '12+ лет опыта',
-		education: 'РНИМУ им. Пирогова',
+		experience: '18+ лет опыта',
+		education: 'ОмГМА',
 	},
 	{
 		name: 'Алешкова Марина Анатольевна',
 		status: ['Медсестра', 'массажист'],
 		photo: marina,
-		experience: '16+ лет опыта',
-		specialization: 'Безоперационная подтяжка, anti-age терапия',
-		education: 'МГМСУ им. Евдокимова',
+		experience: '15+ лет опыта',
+		specialization:
+			'Массаж тела и лица, чистка лица, гидропилинг, пилинг, маска для лица',
+		education: 'ФГОУСПО Омский медицинский колледж',
 	},
 ];
 
@@ -46,7 +48,7 @@ export const DreamTeam = () => {
 
 				<div
 					className={
-						'flex flex flex-row flex-wrap justify-center gap-6 xl:flex-nowrap'
+						'flex flex-row flex-wrap justify-center gap-6 xl:flex-nowrap'
 					}
 				>
 					{team.map((human, idx) => (

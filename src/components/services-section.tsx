@@ -13,7 +13,7 @@ const services = [
 	{
 		icon: Syringe,
 		title: 'Инъекционная косметология',
-		description: 'Ботокс, филлеры, мезотерапия для естественного омоложения',
+		description: '',
 	},
 	{
 		icon: Hospital,
@@ -24,17 +24,17 @@ const services = [
 	{
 		icon: Sparkles,
 		title: 'Уходовые процедуры',
-		description: '...',
+		description: '',
 	},
 	{
 		icon: SmilePlus,
 		title: 'Пилинг и гидропилинг',
-		description: 'SMAS-лифтинг, нитевая подтяжка для упругости кожи',
+		description: '',
 	},
 	{
 		icon: BadgeX,
 		title: 'Удаление папилом',
-		description: 'Индивидуальные программы красоты и здоровья кожи',
+		description: '',
 	},
 	{
 		icon: ScanFace,
@@ -44,7 +44,7 @@ const services = [
 	{
 		icon: Star,
 		title: 'Ботулинотерапия',
-		description: 'Индивидуальные программы красоты и здоровья кожи',
+		description: '',
 	},
 	{
 		icon: Hand,
@@ -55,26 +55,22 @@ const services = [
 
 const ServicesSection = () => {
 	return (
-		<section className="py-20 bg-card">
+		<section className="bg-card py-20">
 			<div className="container mx-auto px-6">
-				<div className="text-center mb-16">
+				<div className="mb-16 text-center">
 					<h2 className="section-title">Наши услуги</h2>
-					<p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-						Предлагаем полный спектр процедур эстетической медицины с
-						использованием современного оборудования
-					</p>
 				</div>
 
-				<div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+				<div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
 					{services.map((service, index) => {
 						const Icon = service.icon;
 						return (
-							<div key={index} className="text-center group hover-lift">
-								<div className="gradient-card rounded-2xl p-8 h-full">
-									<div className="bg-card rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6 shadow-soft">
-										<Icon className="w-8 h-8 text-primary" />
+							<div key={index} className="group hover-lift text-center">
+								<div className="gradient-card h-full rounded-2xl p-8">
+									<div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-card shadow-soft">
+										<Icon className="h-8 w-8 text-primary" />
 									</div>
-									<h3 className="text-xl font-medium mb-4">{service.title}</h3>
+									<h3 className="mb-4 font-medium text-xl">{service.title}</h3>
 									<p className="text-muted-foreground leading-relaxed">
 										{service.description}
 									</p>

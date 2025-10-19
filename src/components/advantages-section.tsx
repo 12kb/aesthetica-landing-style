@@ -1,16 +1,23 @@
-import { Award, CheckCircle, Clock, Users } from 'lucide-react';
-import clinicImage from '@/assets/clinic-interior.jpg';
+import { Award, CheckCircle, Clock, Sparkles, Users } from 'lucide-react';
+import clinicImage2s from '@/assets/interior-2s.jpeg';
+import cosmetics from '@/assets/maori-2.jpeg';
 
 const advantages = [
 	{
 		icon: Users,
-		title: 'Опытные врачи',
+		title: 'Команда',
 		description: 'Команда сертифицированных специалистов с многолетним опытом',
 	},
 	{
 		icon: Award,
 		title: 'Премиальное оборудование',
 		description: 'Используем только современные технологии мирового уровня',
+	},
+	{
+		icon: Sparkles,
+		title: 'Элитная косметика',
+		description:
+			'Используем только премиальные препараты от ведущих мировых брендов',
 	},
 	{
 		icon: CheckCircle,
@@ -20,7 +27,7 @@ const advantages = [
 	{
 		icon: Clock,
 		title: 'Индивидуальный подход',
-		description: 'Разрабатываем персональные программы для каждого клиента',
+		description: 'Разрабатываем персональные программы для каждого пациента',
 	},
 ];
 
@@ -32,7 +39,7 @@ const AdvantagesSection = () => {
 					<div className="fade-in-up">
 						<h2 className="section-title">Почему выбирают нас</h2>
 						<p className="mb-8 text-lg text-muted-foreground">
-							Мы создаем атмосферу доверия и комфорта, где каждый клиент
+							Мы создаем атмосферу доверия и комфорта, где каждый пациент
 							получает максимальное внимание и заботу
 						</p>
 
@@ -58,18 +65,25 @@ const AdvantagesSection = () => {
 						</div>
 					</div>
 
-					<div className="relative">
+					<div className="relative flex flex-col gap-6">
 						<div className="overflow-hidden rounded-2xl shadow-elegant">
 							<img
-								src={clinicImage.src}
+								src={clinicImage2s.src}
 								alt="Интерьер клиники эстетической медицины"
-								className="h-[500px] w-full object-cover"
+								className="h-[300px] w-full object-cover"
+							/>
+						</div>
+						<div className="overflow-hidden rounded-2xl shadow-elegant">
+							<img
+								src={cosmetics.src}
+								alt="Фото премиальной качественной косметики"
+								className="h-[300px] w-full object-cover"
 							/>
 						</div>
 						<div className="-bottom-6 -left-6 absolute rounded-xl border bg-card p-6 shadow-soft">
-							<p className="mb-1 font-bold text-2xl text-primary">500+</p>
+							<p className="mb-1 font-bold text-2xl text-primary">200+</p>
 							<p className="text-muted-foreground text-sm">
-								Довольных клиентов
+								Довольных пациентов
 							</p>
 						</div>
 					</div>
