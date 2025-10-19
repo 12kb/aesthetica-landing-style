@@ -1,5 +1,5 @@
 import { Award, CheckCircle, Clock, Sparkles, Users } from 'lucide-react';
-import clinicImage2s from '@/assets/interior-2s.jpeg';
+import clinicImage2s from '@/assets/interior-1s.jpeg';
 import cosmetics from '@/assets/maori-2.jpeg';
 
 const advantages = [

@@ -1,4 +1,4 @@
-import maori1 from '@/assets/maori-1-l.jpeg';
+import maori1 from '@/assets/main-bg.webp';
 import logomage from '@/assets/maori-logo.png';
 import { Button } from '@/components/ui/button';
 
