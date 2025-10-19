@@ -8,17 +8,20 @@ const contactInfo = [
 	{
 		icon: MapPin,
 		title: 'Адрес',
-		content: ' Омск, ул. Транссибирская 6/2, помещение 3/3',
+		content: 'Омск, ул. Транссибирская 6/2, помещение 3/3',
+		link: 'https://2gis.ru/omsk/firm/70000001103460709?m=73.333583%2C54.956126%2F17.39',
 	},
 	{
 		icon: Phone,
 		title: 'Телефон',
 		content: '+7 (900) 675-56-66',
+		link: 'tel:79006755666',
 	},
 	{
 		icon: Mail,
 		title: 'Email',
 		content: 'oljarus@rambler.ru',
+		link: 'mailto:oljarus@rambler.ru',
 	},
 ];
 
@@ -56,12 +59,12 @@ const ContactSection = () => {
 						</form>
 					</Card>
 
-					<div className="space-y-6">
+					<div className="space-y-8">
 						{contactInfo.map((info, index) => {
 							const Icon = info.icon;
 							return (
 								<Card key={index} className="hover-lift p-6">
-									<div className="flex gap-4">
+									<a className="flex gap-4" href={info.link} target="_blank">
 										<div className="shrink-0 rounded-full bg-gradient-secondary p-3">
 											<Icon className="h-6 w-6 text-primary" />
 										</div>
@@ -71,7 +74,7 @@ const ContactSection = () => {
 												{info.content}
 											</p>
 										</div>
-									</div>
+									</a>
 								</Card>
 							);
 						})}
