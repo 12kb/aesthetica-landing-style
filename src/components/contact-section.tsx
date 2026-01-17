@@ -1,8 +1,6 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import map from '@/assets/map-small.jpg';
 import { Card } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
 import { CONTACTS_SECTION_ID } from '@/lib/const';
 
 const contactInfo = [
@@ -39,25 +37,14 @@ const ContactSection = () => {
 				</div>
 
 				<div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-2">
-					<Card className="p-8 shadow-soft">
-						<h3 className="mb-6 font-medium text-2xl">
-							Записаться на консультацию
-						</h3>
-						<form className="space-y-4">
-							<div className="grid gap-4 sm:grid-cols-2">
-								<Input placeholder="Ваше имя" className="bg-background" />
-								<Input placeholder="Телефон" className="bg-background" />
-							</div>
-							<Input placeholder="Email" className="bg-background" />
-							<Textarea
-								placeholder="Расскажите о ваших пожеланиях"
-								rows={4}
-								className="bg-background"
-							/>
-							<Button className="w-full border-0 bg-gradient-primary shadow-soft hover:opacity-90">
-								Отправить заявку
-							</Button>
-						</form>
+					<Card className="cursor-pointer p-1 shadow-soft">
+						<a
+							target="_blank"
+							href="https://2gis.ru/omsk/search/%D0%BC%D0%B0%D0%BE%D1%80%D0%B8%20%D0%BE%D0%BC%D1%81%D0%BA/firm/70000001103460709/73.3333%2C54.956192?m=73.33324%2C54.956161%2F17.77%2Fp%2F0.98"
+							rel="noopener"
+						>
+							<img src={map.src} />
+						</a>
 					</Card>
 
 					<div className="space-y-8">

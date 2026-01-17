@@ -1,5 +1,4 @@
 import { Award, GraduationCap } from 'lucide-react';
-import ksenia from '@/assets/team/ksenia-p.jpeg';
 import marina from '@/assets/team/marina-a.jpeg';
 import olga from '@/assets/team/olga-r.jpeg';
 import { Card, CardContent } from './ui/card';
