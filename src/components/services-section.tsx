@@ -51,6 +51,7 @@ const services = [
 		icon: Hand,
 		title: 'Массаж',
 		description: 'Тела и лица',
+		fromPrice: '500 ₽',
 	},
 ];
 
@@ -66,7 +67,10 @@ const ServicesSection = () => {
 					{services.map((service, index) => {
 						const Icon = service.icon;
 						return (
-							<div key={index} className="group hover-lift text-center">
+							<div
+								key={index}
+								className="group hover-lift relative text-center"
+							>
 								<div className="gradient-card h-full rounded-2xl p-8">
 									<div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-card shadow-soft">
 										<Icon className="h-8 w-8 text-primary" />
@@ -76,6 +80,11 @@ const ServicesSection = () => {
 										{service.description}
 									</p>
 								</div>
+								{service.fromPrice && (
+									<div className="-right-2 absolute top-4 rotate-6 rounded-2xl bg-red-300 px-2 font-medium text-white text-xl">
+										от {service.fromPrice}
+									</div>
+								)}
 							</div>
 						);
 					})}

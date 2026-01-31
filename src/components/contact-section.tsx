@@ -1,5 +1,7 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
-import map from '@/assets/map-small.jpg';
+import map2 from '@/assets/map.jpg';
+import Telegram from '@/assets/telegram.svg?react';
+import TelegramFull from '@/assets/telegram-full.svg?react';
 import { Card } from '@/components/ui/card';
 import { CONTACTS_SECTION_ID } from '@/lib/const';
 
@@ -22,6 +24,12 @@ const contactInfo = [
 		content: 'oljarus@rambler.ru',
 		link: 'mailto:oljarus@rambler.ru',
 	},
+	{
+		icon: Telegram,
+		title: 'Telegram',
+		content: '+7 900 675 56 66',
+		link: 'https://t.me/+79006755666',
+	},
 ];
 
 const ContactSection = () => {
@@ -43,7 +51,7 @@ const ContactSection = () => {
 							href="https://2gis.ru/omsk/search/%D0%BC%D0%B0%D0%BE%D1%80%D0%B8%20%D0%BE%D0%BC%D1%81%D0%BA/firm/70000001103460709/73.3333%2C54.956192?m=73.33324%2C54.956161%2F17.77%2Fp%2F0.98"
 							rel="noopener"
 						>
-							<img src={map.src} />
+							<img src={map2.src} />
 						</a>
 					</Card>
 
@@ -67,6 +75,17 @@ const ContactSection = () => {
 							);
 						})}
 					</div>
+				</div>
+				<div className="mt-10 flex w-full flex-row justify-center">
+					<a
+						className="flex flex-row items-center gap-3 underline"
+						href="https://t.me/maoriomsk"
+						target="_blank"
+						rel="noopener"
+					>
+						Подписывайтесь на наш Telegram канал
+						<TelegramFull className="h-6 w-6" />
+					</a>
 				</div>
 			</div>
 		</section>
