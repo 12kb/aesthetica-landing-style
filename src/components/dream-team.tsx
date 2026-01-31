@@ -45,7 +45,7 @@ export const DreamTeam = () => {
 						<Card
 							key={idx}
 							className={
-								'hover-lift w-[432px] shrink-1 overflow-hidden border-0 text-card-foreground shadow-sm'
+								'hover-lift w-[432px] max-w-[calc(100vw_-_20px)] shrink-1 overflow-hidden border-0 text-card-foreground shadow-sm'
 							}
 						>
 							<img src={human.photo.src} />

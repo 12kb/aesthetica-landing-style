@@ -83,7 +83,9 @@ const ContactSection = () => {
 						target="_blank"
 						rel="noopener"
 					>
-						Подписывайтесь на наш Telegram канал
+						<span className="text-end">
+							Подписывайтесь на наш Telegram канал
+						</span>
 						<TelegramFull className="h-6 w-6" />
 					</a>
 				</div>
