@@ -81,7 +81,7 @@ const ServicesSection = () => {
 									</p>
 								</div>
 								{service.fromPrice && (
-									<div className="-right-2 absolute top-4 rotate-6 rounded-2xl bg-red-300 px-2 font-medium text-white text-xl">
+									<div className="absolute top-3 right-3 rounded-2xl bg-red-300 px-2 font-medium text-white text-xl">
 										от {service.fromPrice}
 									</div>
 								)}
