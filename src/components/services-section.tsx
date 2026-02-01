@@ -19,7 +19,7 @@ const services = [
 	{
 		icon: Hospital,
 		title: 'Прием врача',
-		description: 'Прием кометолога, дерматолога',
+		description: 'Прием косметолога, дерматолога',
 	},
 
 	{
