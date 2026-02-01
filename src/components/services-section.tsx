@@ -65,7 +65,7 @@ const services = [
 
 const ServicesSection = () => {
 	return (
-		<section className="bg-card py-20" id={SERVICES_SECTION_ID}>
+		<section className="bg-card py-10" id={SERVICES_SECTION_ID}>
 			<div className="container mx-auto px-6">
 				<div className="mb-16 text-center">
 					<h2 className="section-title">Наши услуги</h2>
@@ -96,6 +96,9 @@ const ServicesSection = () => {
 							</div>
 						);
 					})}
+				</div>
+				<div className="mt-10 flex w-full flex-row justify-center text-red-400">
+					Имеются противопоказания, необходима консультация специалиста
 				</div>
 			</div>
 		</section>
