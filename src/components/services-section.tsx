@@ -8,6 +8,7 @@ import {
 	Star,
 	Syringe,
 } from 'lucide-react';
+import { FormProvider } from 'react-hook-form';
 import { SERVICES_SECTION_ID } from '@/lib/const';
 
 const services = [
@@ -15,43 +16,50 @@ const services = [
 		icon: Syringe,
 		title: 'Инъекционная косметология',
 		description: '',
+		fromPrice: 'от 6000 ₽',
 	},
 	{
 		icon: Hospital,
 		title: 'Прием врача',
 		description: 'Прием косметолога, дерматолога',
+		fromPrice: 'от 1500 ₽',
 	},
 
 	{
 		icon: Sparkles,
 		title: 'Уходовые процедуры',
 		description: '',
+		fromPrice: 'от 5000 ₽',
 	},
 	{
 		icon: SmilePlus,
 		title: 'Пилинг и гидропилинг',
 		description: '',
+		fromPrice: 'от 3000 ₽',
 	},
 	{
 		icon: BadgeX,
 		title: 'Удаление папилом',
 		description: '',
+		fromPrice: 'от 300 ₽',
 	},
 	{
 		icon: ScanFace,
 		title: 'Чистка лица',
 		description: 'Индивидуальные программы красоты и здоровья кожи',
+		fromPrice: 'от 3000 ₽',
 	},
 	{
 		icon: Star,
 		title: 'Ботулинотерапия',
 		description: '',
+		fromPrice: 'от 350 ₽',
 	},
 	{
 		icon: Hand,
 		title: 'Массаж',
 		description: 'Тела и лица',
-		fromPrice: '500 ₽',
+		fromPrice: 'от 1000 ₽',
 	},
 ];
 
@@ -82,7 +90,7 @@ const ServicesSection = () => {
 								</div>
 								{service.fromPrice && (
 									<div className="absolute top-3 right-3 rounded-2xl bg-red-300 px-2 font-medium text-white text-xl">
-										от {service.fromPrice}
+										{service.fromPrice}
 									</div>
 								)}
 							</div>
