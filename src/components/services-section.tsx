@@ -29,7 +29,7 @@ const services = [
 		icon: Sparkles,
 		title: 'Уходовые процедуры',
 		description: '',
-		fromPrice: 'от 5000 ₽',
+		fromPrice: 'от 600 ₽',
 	},
 	{
 		icon: SmilePlus,
