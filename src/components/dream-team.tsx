@@ -30,10 +30,6 @@ export const DreamTeam = () => {
 			<div className={'container flex w-full flex-col items-center'}>
 				<div className={'mb-12 text-center'}>
 					<h2 className="section-title">Наша команда</h2>
-					<p className={'max-w-2xl text-lg text-muted-foreground'}>
-						Профессиональные врачи с многолетним опытом и международными
-						сертификатами
-					</p>
 				</div>
 
 				<div
