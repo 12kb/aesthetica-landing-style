@@ -1,67 +1,5 @@
-import {
-	BadgeX,
-	Hand,
-	Hospital,
-	ScanFace,
-	SmilePlus,
-	Sparkles,
-	Star,
-	Syringe,
-} from 'lucide-react';
-import { FormProvider } from 'react-hook-form';
+import { services } from '@/data/services';
 import { SERVICES_SECTION_ID } from '@/lib/const';
-
-const services = [
-	{
-		icon: Syringe,
-		title: 'Инъекционная косметология',
-		description: '',
-		fromPrice: 'от 6000 ₽',
-	},
-	{
-		icon: Hospital,
-		title: 'Прием врача',
-		description: 'Прием косметолога, дерматолога',
-		fromPrice: 'от 1500 ₽',
-	},
-
-	{
-		icon: Sparkles,
-		title: 'Уходовые процедуры',
-		description: '',
-		fromPrice: 'от 600 ₽',
-	},
-	{
-		icon: SmilePlus,
-		title: 'Пилинг и гидропилинг',
-		description: '',
-		fromPrice: 'от 3000 ₽',
-	},
-	{
-		icon: BadgeX,
-		title: 'Удаление папилом',
-		description: '',
-		fromPrice: 'от 300 ₽',
-	},
-	{
-		icon: ScanFace,
-		title: 'Чистка лица',
-		description: 'Индивидуальные программы красоты и здоровья кожи',
-		fromPrice: 'от 3000 ₽',
-	},
-	{
-		icon: Star,
-		title: 'Ботулинотерапия',
-		description: '',
-		fromPrice: 'от 350 ₽',
-	},
-	{
-		icon: Hand,
-		title: 'Массаж',
-		description: 'Тела и лица',
-		fromPrice: 'от 1000 ₽',
-	},
-];
 
 const ServicesSection = () => {
 	return (
@@ -75,9 +13,10 @@ const ServicesSection = () => {
 					{services.map((service, index) => {
 						const Icon = service.icon;
 						return (
-							<div
+							<a
 								key={index}
-								className="group hover-lift relative text-center"
+								href={`/services/${service.name}`}
+								className="group hover-lift relative cursor-pointer text-center"
 							>
 								<div className="gradient-card h-full rounded-2xl p-8">
 									<div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-card shadow-soft">
@@ -93,7 +32,7 @@ const ServicesSection = () => {
 										{service.fromPrice}
 									</div>
 								)}
-							</div>
+							</a>
 						);
 					})}
 				</div>
