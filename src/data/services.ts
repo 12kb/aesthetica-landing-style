@@ -9,13 +9,22 @@ import {
 	Star,
 	Syringe,
 } from 'lucide-react';
+import botulinumImage from '@/assets/botulinum.jpg';
+import faceCleaningImage from '@/assets/face-cleaning.jpg';
+import injectionsImage from '@/assets/injections-2.jpg';
+import massageImage from '@/assets/massage.jpg';
+import nursingImage from '@/assets/nursing.jpg';
+import papilomaImage from '@/assets/papiloma.jpg';
+import pillingImage from '@/assets/pilling.jpg';
+import doctorImage from '@/assets/visit-doctor.jpg';
 
-type ServiceDef = {
+export type ServiceDef = {
 	icon: LucideIcon;
 	title: string;
 	description: string;
 	fromPrice: string;
 	name: string;
+	image: { src: string; alt: string };
 	page: {
 		shortDescription: string;
 		longDescription: string[];
@@ -34,6 +43,10 @@ export const services: ServiceDef[] = [
 		description: '',
 		fromPrice: 'от 6 000 ₽',
 		name: 'injections',
+		image: {
+			src: injectionsImage.src,
+			alt: 'Инъекционная косметология',
+		},
 		page: {
 			shortDescription:
 				'Коррекция возрастных изменений и улучшение качества кожи с помощью инъекций.',
@@ -96,6 +109,10 @@ export const services: ServiceDef[] = [
 		description: 'Прием косметолога, дерматолога',
 		fromPrice: 'от 1 500 ₽',
 		name: 'doctor',
+		image: {
+			src: doctorImage.src,
+			alt: 'Прием врача в клинике',
+		},
 		page: {
 			shortDescription:
 				'Консультация косметолога и дерматолога с подбором персонального плана процедур.',
@@ -122,6 +139,10 @@ export const services: ServiceDef[] = [
 		description: '',
 		fromPrice: 'от 600 ₽',
 		name: 'nursing',
+		image: {
+			src: nursingImage.src,
+			alt: 'Уходовые процедуры',
+		},
 		page: {
 			shortDescription:
 				'Профессиональный уход для сияния, увлажнения и восстановления барьера кожи.',
@@ -150,6 +171,10 @@ export const services: ServiceDef[] = [
 		description: '',
 		fromPrice: 'от 3 000 ₽',
 		name: 'pilling',
+		image: {
+			src: pillingImage.src,
+			alt: 'Пилинг и гидропилинг',
+		},
 		page: {
 			shortDescription:
 				'Обновление кожи, выравнивание тона и текстуры с деликатным очищением.',
@@ -185,6 +210,10 @@ export const services: ServiceDef[] = [
 		description: '',
 		fromPrice: 'от 300 ₽',
 		name: 'papilloma',
+		image: {
+			src: papilomaImage.src,
+			alt: 'Удаление папилом',
+		},
 		page: {
 			shortDescription:
 				'Аккуратное удаление доброкачественных новообразований с минимальной травматизацией.',
@@ -206,6 +235,10 @@ export const services: ServiceDef[] = [
 		description: 'Индивидуальные программы красоты и здоровья кожи',
 		fromPrice: 'от 3 000 ₽',
 		name: 'face-cleaning',
+		image: {
+			src: faceCleaningImage.src,
+			alt: 'Чистка лица',
+		},
 		page: {
 			shortDescription:
 				'Глубокое очищение кожи и индивидуальные программы здоровья и красоты лица.',
@@ -227,6 +260,10 @@ export const services: ServiceDef[] = [
 		description: '',
 		fromPrice: 'от 350 ₽',
 		name: 'botulin-therapy',
+		image: {
+			src: botulinumImage.src,
+			alt: 'Ботулинотерапия',
+		},
 		page: {
 			shortDescription:
 				'Коррекция мимических морщин и профилактика их появления.',
@@ -253,6 +290,10 @@ export const services: ServiceDef[] = [
 		description: 'Тела и лица',
 		fromPrice: 'от 1 000 ₽',
 		name: 'massage',
+		image: {
+			src: massageImage.src,
+			alt: 'Массаж лица и тела',
+		},
 		page: {
 			shortDescription:
 				'Расслабляющие и моделирующие программы для лица и тела.',
