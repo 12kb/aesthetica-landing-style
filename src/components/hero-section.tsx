@@ -1,19 +1,9 @@
-import { useCallback } from 'react';
 import mainBg from '@/assets/main-bg.webp';
 import logomage from '@/assets/maori-logo.png';
 import { Button } from '@/components/ui/button';
 import { CONTACTS_SECTION_ID, SERVICES_SECTION_ID } from '@/lib/const';
-import { scrollToId } from '@/lib/utils';
 
 export const HeroSection = () => {
-	const handleServicesClick = useCallback(() => {
-		scrollToId(SERVICES_SECTION_ID);
-	}, []);
-
-	const handleScheduleVisitClick = useCallback(() => {
-		scrollToId(CONTACTS_SECTION_ID);
-	}, []);
-
 	return (
 		<section className="hero-bg relative h-screen select-none overflow-hidden">
 			<div
@@ -29,6 +19,7 @@ export const HeroSection = () => {
 					<img
 						className="w-[160px] sm:w-[170px] md:w-[200px] xl:w-[230px]"
 						src={logomage.src}
+						alt="Логотип клиники МАОРИ"
 					/>
 				</div>
 
@@ -41,19 +32,23 @@ export const HeroSection = () => {
 						</p>
 						<div className="flex flex-col justify-center gap-4 sm:flex-row">
 							<Button
+								asChild
 								size="lg"
 								className="border-0 bg-gradient-primary px-8 text-lg shadow-soft hover:opacity-90"
-								onClick={handleScheduleVisitClick}
 							>
-								Записаться на консультацию
+								<a href={`#${CONTACTS_SECTION_ID}`} aria-label="Перейти к блоку контактов">
+									Записаться на консультацию
+								</a>
 							</Button>
 							<Button
+								asChild
 								variant="outline"
 								size="lg"
 								className="border-primary px-8 text-lg text-primary hover:bg-primary hover:text-primary-foreground"
-								onClick={handleServicesClick}
 							>
-								Наши услуги
+								<a href={`#${SERVICES_SECTION_ID}`} aria-label="Перейти к списку услуг">
+									Наши услуги
+								</a>
 							</Button>
 						</div>
 					</div>

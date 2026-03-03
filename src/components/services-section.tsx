@@ -5,9 +5,6 @@ import { ServiceCard } from './service-card';
 const ServicesSection = () => {
 	return (
 		<section className="bg-card py-10" id={SERVICES_SECTION_ID}>
-			<div className="fixed top-0 left-0 flex h-screen w-screen flex-col justify-center">
-				<div className="h-1/5 w-full"></div>
-			</div>
 			<div className="container mx-auto px-6">
 				<div className="mb-16 text-center">
 					<h2 className="section-title">Наши услуги</h2>

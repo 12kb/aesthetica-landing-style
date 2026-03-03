@@ -13,7 +13,12 @@ export async function getStaticPaths() {
 const { service } = Astro.props;
 ---
 
-<Layout title={`${service.title} — Клиника эстетической медицины МАОРИ`}>
+<Layout
+  title={`${service.title} в Омске — Клиника МАОРИ`}
+  description={service.page.shortDescription}
+  canonicalPath={`/services/${service.name}/`}
+  ogType="article"
+>
   <main class="min-h-screen bg-background">
     <section class="hero-bg relative overflow-hidden">
       <div class="container mx-auto px-6 py-16 md:py-24">

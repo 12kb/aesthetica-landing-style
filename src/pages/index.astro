@@ -8,13 +8,17 @@ import ServicesSection from "@/components/services-section";
 import Layout from "@/layouts/layout.astro";
 ---
 
-<Layout>
-  <div class="min-h-screen min-w-[310px]">
+<Layout
+  title="Клиника эстетической медицины МАОРИ в Омске"
+  description="Клиника МАОРИ в Омске: прием врача-косметолога, инъекционная косметология, пилинг, чистка лица, массаж и уходовые процедуры."
+  canonicalPath="/"
+>
+  <main class="min-h-screen min-w-[310px]">
     <HeroSection client:idle />
     <ServicesSection client:load />
     <AdvantagesSection />
     <DreamTeam />
     <ContactSection />
     <LicenseBlock />
-  </div>
+  </main>
 </Layout>

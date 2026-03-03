@@ -1,18 +1,102 @@
 ---
 import "@/styles/tw.css";
 import "@/styles/app.css";
+import ogImage from "@/assets/maori-full-logo.jpg";
 
-const { title = "Клиника эстетической медицины МАОРИ" } = Astro.props;
+const defaultTitle = "Клиника эстетической медицины МАОРИ в Омске";
+const defaultDescription =
+  "МАОРИ - центр эстетической медицины в Омске. Инъекционная косметология, прием врача, пилинг, чистка лица, массаж и удаление папилом.";
+const siteName = "Клиника эстетической медицины МАОРИ";
+
+const {
+  // biome-ignore lint/correctness/noUnusedVariables: Used in template
+  title = defaultTitle,
+  description = defaultDescription,
+  canonicalPath,
+  // biome-ignore lint/correctness/noUnusedVariables: Used in template
+  ogType = "website",
+  noindex = false,
+} = Astro.props;
+
+const configuredSiteUrl = import.meta.env.PUBLIC_SITE_URL?.trim();
+
+const getSiteOrigin = () => {
+  if (Astro.site) {
+    return Astro.site.toString();
+  }
+
+  if (!configuredSiteUrl) {
+    return undefined;
+  }
+
+  try {
+    return new URL(configuredSiteUrl).toString();
+  } catch {
+    return undefined;
+  }
+};
+
+const siteOrigin = getSiteOrigin();
+const canonicalUrl = siteOrigin
+  ? new URL(canonicalPath ?? Astro.url.pathname, siteOrigin).toString()
+  : undefined;
+const ogImageUrl = siteOrigin
+  ? new URL(ogImage.src, siteOrigin).toString()
+  : ogImage.src;
+// biome-ignore lint/correctness/noUnusedVariables: Used in <head> template below.
+const robotsContent = noindex
+  ? "noindex, nofollow"
+  : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
+// biome-ignore lint/correctness/noUnusedVariables: Used in <script type="application/ld+json"> below.
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  name: siteName,
+  description,
+  image: ogImageUrl,
+  url: canonicalUrl ?? siteOrigin,
+  telephone: "+7 900 675-56-66",
+  email: "oljarus@rambler.ru",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "ул. Транссибирская 6/2, помещение 3/3",
+    addressLocality: "Омск",
+    addressCountry: "RU",
+  },
+  sameAs: ["https://t.me/maoriomsk"],
+  areaServed: "Омск",
+};
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsContent} />
+    <meta name="theme-color" content="#f4f0ef" />
+    <meta name="yandex-verification" content="5022226ec968762e" />
     <link rel="icon" type="image/ico" href="/favicon.ico" />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:image" content={ogImageUrl} />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData)}
+    />
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
       (function (m, e, t, r, i, k, a) {

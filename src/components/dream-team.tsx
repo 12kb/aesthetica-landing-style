@@ -37,16 +37,20 @@ export const DreamTeam = () => {
 						'flex flex-row flex-wrap justify-center gap-6 xl:flex-nowrap'
 					}
 				>
-					{team.map((human, idx) => (
+					{team.map((human) => (
 						<Card
-							key={idx}
+							key={human.name}
 							className={
 								'hover-lift w-[432px] max-w-[calc(100vw_-_20px)] shrink-1 overflow-hidden border-0 text-card-foreground shadow-sm'
 							}
 						>
-							<img src={human.photo.src} />
+							<img
+								src={human.photo.src}
+								alt={`Фото специалиста ${human.name}`}
+								loading="lazy"
+							/>
 							<CardContent className={'bg-card p-6'}>
-								<div className={'mb-2 font-medium text-xl'}>{human.name}</div>
+								<h3 className={'mb-2 font-medium text-xl'}>{human.name}</h3>
 								<p className={'mb-4 text-primary text-sm'}>
 									{human.status.join(', ')}
 								</p>

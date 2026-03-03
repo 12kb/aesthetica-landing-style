@@ -4,6 +4,7 @@
 - Single-page marketing site built with Astro + React components.
 - Entry page: `src/pages/index.astro` composes section components.
 - Layout wrapper: `src/layouts/layout.astro` (imports global styles, sets HTML shell).
+- Production domain: `https://maori.su`.
 
 ## Tech stack
 - Astro 5 with React integration.
@@ -13,6 +14,7 @@
 ## Key paths
 - Pages: `src/pages/index.astro`
 - Layouts: `src/layouts/layout.astro`
+- SEO sitemap route: `src/pages/sitemap.xml.ts`
 - React sections: `src/components/*`
 - UI primitives (shadcn/Radix): `src/components/ui/*`
 - Global styles: `src/styles/tw.css` (design tokens + utilities), `src/styles/app.css` (legacy extras)
@@ -38,3 +40,10 @@
 
 ## Output
 - Static build output goes to `dist/`.
+
+## SEO notes
+- Keep canonical and site URL aligned with `https://maori.su`.
+- Update these files together if domain changes:
+  - `astro.config.mjs`
+  - `public/robots.txt`
+  - `src/pages/sitemap.xml.ts`
