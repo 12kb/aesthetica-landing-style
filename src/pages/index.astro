@@ -4,6 +4,7 @@ import ContactSection from "@/components/contact-section";
 import { DreamTeam } from "@/components/dream-team";
 import { HeroSection } from "@/components/hero-section";
 import { LicenseBlock } from "@/components/licence-block";
+import { Reviews2GisSection } from "@/components/reviews-2gis-section";
 import ServicesSection from "@/components/services-section";
 import Layout from "@/layouts/layout.astro";
 ---
@@ -18,6 +19,7 @@ import Layout from "@/layouts/layout.astro";
     <ServicesSection client:load />
     <AdvantagesSection />
     <DreamTeam />
+    <Reviews2GisSection client:visible />
     <ContactSection />
     <LicenseBlock />
   </main>
