@@ -1,13 +1,21 @@
 import { useEffect, useState } from 'react';
 import { fetchReviews } from '@/api/reviews';
-import { fallbackReviews, type ReviewItem } from '@/data/reviews';
 import { formatDate } from '@/lib/utils';
+
+export type ReviewItem = {
+	id: string;
+	author: string;
+	text: string;
+	rating: number;
+	date: string;
+	avatarUrl: string | undefined;
+};
 
 const cleanText = (text: string | undefined) =>
 	text?.replace(/\s+/g, ' ').trim() ?? '';
 
 export const useReviews = () => {
-	const [reviews, setReviews] = useState<ReviewItem[]>(fallbackReviews);
+	const [reviews, setReviews] = useState<ReviewItem[]>([]);
 
 	useEffect(() => {
 		const controller = new AbortController();
